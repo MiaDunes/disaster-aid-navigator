@@ -660,3 +660,8 @@ body{
 #landingView .whatsnew-box{background:var(--accent-tint);border:1px solid #EBCB9A;border-radius:14px;padding:16px 18px;}
 #landingView .whatsnew-box h3{font-size:13px;font-weight:700;color:#5B3A12;margin:0 0 8px;}
 #landingView .whatsnew-box ul{margin:0;padding-left:18px;font-size:13.5px;line-height:1.6;color:#5B3A12;}
+/* Logo: Help Pin next to the name in every top bar */
+.wordmark{display:flex;align-items:center;gap:10px;}
+.wordmark .logo-pin{width:32px;height:32px;flex:none;}
+#planView .wordmark .logo-pin,#quizView .wordmark .logo-pin{width:28px;height:28px;}
+@media (max-width:520px){.wordmark .logo-pin{width:26px;height:26px;}.wordmark{gap:8px;}}
