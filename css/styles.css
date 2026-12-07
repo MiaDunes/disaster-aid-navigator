@@ -665,3 +665,6 @@ body{
 .wordmark .logo-pin{width:32px;height:32px;flex:none;}
 #planView .wordmark .logo-pin,#quizView .wordmark .logo-pin{width:28px;height:28px;}
 @media (max-width:520px){.wordmark .logo-pin{width:26px;height:26px;}.wordmark{gap:8px;}}
+/* Copyright line */
+.copyright{flex-basis:100%;margin:8px 0 0;font-size:12px;color:var(--ink-soft);}
+#planView .copyright{margin-top:12px;}

@@ -314,6 +314,7 @@ function showPlan(keep){
   html += `<div class="actions"><button id="planHelp" style="font-family:Manrope,sans-serif;font-size:14.5px;font-weight:700;padding:13px 24px;border-radius:11px;border:none;background:var(--primary);color:#F6F2E8;cursor:pointer;">${esc(t('Get help applying'))}</button><button class="btn btn-primary" id="planPrint" style="font-family:Manrope,sans-serif;font-size:14.5px;font-weight:700;padding:13px 24px;border-radius:11px;border:none;background:var(--primary);color:#F6F2E8;cursor:pointer;">${esc(t('Print or save this plan'))}</button></div>`;
   html += `<p class="fine"><strong>${esc(t('This is a navigation tool, not an application.'))}</strong> ${esc(tf('Nothing here was sent to FEMA, SBA, your state, or the Red Cross. Statuses come from fixed rules reviewed against official pages (data {v}), and program details change with each disaster, so confirm at the official links.',{v:DATA_VERSION}))} <span class="scam">${esc(t('Anyone who asks you to pay for help applying for disaster aid is not legitimate.'))}</span></p>`;
 
+  html += '<p class="copyright">&copy; 2026 Mia Bracken. All rights reserved.</p>';
   document.getElementById('planBody').innerHTML = html;
   document.getElementById('planPrint').addEventListener('click',()=>window.print());
   document.getElementById('planHelp').addEventListener('click',openConsent);
